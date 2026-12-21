@@ -23,5 +23,5 @@ Este pacote contém SOMENTE o serviço intermediário de voz, não contém o apl
 - Não inclua o ZIP completo da Jornada neste repositório.
 - Este serviço usa `edge-tts`, uma interface não oficial; disponibilidade e limites podem mudar.
 - O texto enviado para síntese é processado por um serviço de voz online; evite dados pessoais sensíveis.
-- CORS não protege contra abuso. Antes de uso público, precisamos adicionar autenticação/limites e definir a origem correta.
+- O serviço limita chamadas, simultaneidade, tamanho e tempo de síntese; CORS não é autenticação nem impede acesso direto. Configure a origem definitiva e proteções de borda antes do uso público.
 - A aplicação não poderá usar o Edge-TTS até que o serviço seja implantado e o URL HTTPS seja configurado no app.
